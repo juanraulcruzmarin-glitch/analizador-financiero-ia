@@ -1,0 +1,8 @@
+{
+  "name": "InvestAI",
+  "description": "Plataforma inteligente en español para generar portafolios personalizados de exactamente 5 acciones reales en pesos colombianos (COP) según tu edad, ingresos, capital disponible, horizonte y tolerancia al riesgo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
